@@ -9,18 +9,18 @@ the potential mito contigs.
 from Bio import SeqIO
 import os 
 
-def get_num_seqs(in_fasta):
-    """Gets the number of sequences in a FASTA file.
+def get_num_seqs(in_fasta, format):
+    """Gets the number of sequences in a FASTA or FASTQ file.
      
     Args:
-        in_fasta (str): input FASTA file 
+        in_fasta (str): input FASTA or FASTQ file
     
     Returns: 
-        int: number of sequences in FASTA file
+        int: number of sequences in FASTA or FASTQ file
     """
 
     c = 0
-    for rec in SeqIO.parse(in_fasta, "fasta"):
+    for rec in SeqIO.parse(in_fasta, format):
         c += 1
     return c
 

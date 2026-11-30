@@ -21,7 +21,9 @@ import logging
 import pandas as pd
 import sys
 
-def parse_blast(query_perc=50, min_query_perc=80, max_query_len=5):
+#CHANGE
+#def parse_blast(query_perc=50, min_query_perc=80, max_query_len=5):
+def parse_blast(query_perc, min_query_perc, max_query_len):
     logging.info("Filtering thresholds applied:")
     logging.info(f"Minimum query percentage = {query_perc}")
     logging.info(f"Minimum query length = {min_query_perc}% subject length")
